@@ -45,14 +45,6 @@
 | SI 2019/855 | `legislation/SI_2019_855.xml.zip` | legislation.gov.uk | Russia (Sanctions) (EU Exit) Regulations | — |
 | SAMLA 2018 | `legislation/SAMLA_2018.xml.zip` | legislation.gov.uk | Sanctions and Anti-Money Laundering Act 2018 | — |
 
-## Известные пробелы
-
-- **`ssinew19.pdf`** — отсутствует: в Wayback нет снимка, вероятно OFAC не публиковал отдельный файл за тот период (изменений SSI не было).
-- **Уведомления OFSI 2014–10/2022** — невосстановимы (прямые URL отдают 410 Gone, сами PDF не архивированы).
-- **Исторические срезы EU FSF** — `webgate.ec.europa.eu` отдаёт 403 и не архивирован; историчность ЕС покрыта аннексами консолидированных версий регламентов и решений CFSP.
-- **FAQ/пресс-релизы OFAC, имплементирующие регламенты ЕС, общие лицензии OFSI/OTSI** — не добавлены (находимы в открытых источниках).
-- **Де-листинги** — отдельного набора нет; вычисляются только диффом между срезами списков.
-
 ## Как обновлять
 
 - **США:** OFAC `https://sanctionslist.ofac.treas.gov` (SDN/non-SDN), eCFR `https://www.ecfr.gov`, Executive Orders через `https://www.govinfo.gov/link/fr/{vol}/{page}?link-type=pdf`.
